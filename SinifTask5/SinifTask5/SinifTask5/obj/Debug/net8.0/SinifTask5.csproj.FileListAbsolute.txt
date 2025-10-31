@@ -1,0 +1,14 @@
+C:\Users\Student\Desktop\SinifTask5\SinifTask5\SinifTask5\bin\Debug\net8.0\SinifTask5.exe
+C:\Users\Student\Desktop\SinifTask5\SinifTask5\SinifTask5\bin\Debug\net8.0\SinifTask5.deps.json
+C:\Users\Student\Desktop\SinifTask5\SinifTask5\SinifTask5\bin\Debug\net8.0\SinifTask5.runtimeconfig.json
+C:\Users\Student\Desktop\SinifTask5\SinifTask5\SinifTask5\bin\Debug\net8.0\SinifTask5.dll
+C:\Users\Student\Desktop\SinifTask5\SinifTask5\SinifTask5\bin\Debug\net8.0\SinifTask5.pdb
+C:\Users\Student\Desktop\SinifTask5\SinifTask5\SinifTask5\obj\Debug\net8.0\SinifTask5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Desktop\SinifTask5\SinifTask5\SinifTask5\obj\Debug\net8.0\SinifTask5.AssemblyInfoInputs.cache
+C:\Users\Student\Desktop\SinifTask5\SinifTask5\SinifTask5\obj\Debug\net8.0\SinifTask5.AssemblyInfo.cs
+C:\Users\Student\Desktop\SinifTask5\SinifTask5\SinifTask5\obj\Debug\net8.0\SinifTask5.csproj.CoreCompileInputs.cache
+C:\Users\Student\Desktop\SinifTask5\SinifTask5\SinifTask5\obj\Debug\net8.0\SinifTask5.dll
+C:\Users\Student\Desktop\SinifTask5\SinifTask5\SinifTask5\obj\Debug\net8.0\refint\SinifTask5.dll
+C:\Users\Student\Desktop\SinifTask5\SinifTask5\SinifTask5\obj\Debug\net8.0\SinifTask5.pdb
+C:\Users\Student\Desktop\SinifTask5\SinifTask5\SinifTask5\obj\Debug\net8.0\SinifTask5.genruntimeconfig.cache
+C:\Users\Student\Desktop\SinifTask5\SinifTask5\SinifTask5\obj\Debug\net8.0\ref\SinifTask5.dll
